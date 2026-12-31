@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["MZSH42WPCQ.com.clarkstoro.dishpin"],
+        "components": [{ "/": "/dishpin/posto/" }, { "/": "/dishpin/accesso/" }]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["MZSH42WPCQ.com.clarkstoro.dishpin"]
+  }
+}
