@@ -1,6 +1,8 @@
 # clarkstoro.github.io
 
-Personal website of Emanuele Maso, online at https://clarkstoro.github.io/
+Personal website of Emanuele Maso, online at https://emanuelemaso.com/
+
+Cloudflare Pages publishes this repository there. GitHub Pages still serves it at https://clarkstoro.github.io/, where the page only forwards to the site above. Keep GitHub Pages on and do not set a custom domain here.
 
 Plain HTML and CSS, nothing to build. Open `index.html` in a browser to preview it.
 

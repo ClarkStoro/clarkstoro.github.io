@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    // The old GitHub address only forwards to the real site.
+    if (location.hostname === "clarkstoro.github.io") {
+      location.replace("https://emanuelemaso.com/" + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emanuele Maso, Senior Software Engineer and mobile specialist</title>
   <meta name="description" content="Emanuele Maso, senior software engineer from Treviso, Italy. Android, iOS and cross-platform apps since 2019, with Kotlin Multiplatform, Compose and Flutter.">
